@@ -1,0 +1,6 @@
+{
+  "name": "Harmonic Gravity: Secondary Dominants",
+  "description": "An interactive scientific music theory laboratory exploring secondary dominants through acoustic vector physics, dynamic keyboard diagrams, circular harmonic orbits, and voice-leading synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
